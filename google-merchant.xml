@@ -17,6 +17,7 @@
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Décoration faite main &gt; Maison et douceur</g:product_type>
       <g:google_product_category>696</g:google_product_category>
+      <g:material>Galet/Bois</g:material>
       <g:shipping><g:country>FR</g:country><g:service>Livraison à domicile</g:service><g:price>5.90 EUR</g:price></g:shipping>
     </item>
     <item>
@@ -257,22 +258,6 @@
       <g:product_type>Décoration faite main &gt; Décorations saisonnières</g:product_type>
       <g:google_product_category>696</g:google_product_category>
       <g:material>Bois</g:material>
-      <g:shipping><g:country>FR</g:country><g:service>Livraison à domicile</g:service><g:price>5.90 EUR</g:price></g:shipping>
-    </item>
-    <item>
-      <g:id>2dd5adb0-cfc5-420d-abe7-d50656ce8da0</g:id>
-      <g:title>Jardin de cactus – fait main dans les Vosges</g:title>
-      <g:description>Apportez une petite touche d’évasion et d’originalité à votre intérieur avec ce charmant jardin de cactus entièrement réalisé à la main. Installés dans une jolie bassine métallique garnie de mousse naturelle et agrémentée de petits galets, ces cactus en pierre ont été soigneusement peints et décorés à la main. Chaque détail — fleurs, motifs et couleurs — apporte à cette création son caractère unique. 🌵 Une décoration qui ne pique pas et qui ne demande aucun arrosage ! Elle trouvera facilement sa place sur une étagère, une console, une table ou dans une véranda.</g:description>
-      <g:link>https://atelier-isabelle.fr/creations/jardin-de-cactus-2</g:link>
-      <g:image_link>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/jardin-de-cactus-2.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>22.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>L'Atelier d'Isabelle</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Décoration faite main &gt; Décorations saisonnières</g:product_type>
-      <g:google_product_category>696</g:google_product_category>
-      <g:material>Galet</g:material>
       <g:shipping><g:country>FR</g:country><g:service>Livraison à domicile</g:service><g:price>5.90 EUR</g:price></g:shipping>
     </item>
     <item>
@@ -521,7 +506,7 @@
       <g:description>« Le plus doux bonheur est celui qu’on partage » : une jolie création pleine de poésie et de douceur, réalisée entièrement à la main. Deux personnages délicatement façonnés en papier se rapprochent dans une scène tendre et complice. Leurs vêtements aux motifs différents, les petits détails réalisés à la main et le délicat bouquet de fleurs apportent à l’ensemble beaucoup de charme et de personnalité. Présentée dans un cadre blanc, cette décoration trouvera facilement sa place dans une maison, sur un meuble ou accrochée au mur. Une création originale qui peut également être une belle idée de cadeau pour célébrer un couple, une rencontre, un anniversaire de mariage ou simplement l’amour et la complicité.</g:description>
       <g:link>https://atelier-isabelle.fr/creations/le-bonheur-a-deux</g:link>
       <g:image_link>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/le-bonheur-a-deux.webp</g:image_link>
-      <g:availability>backorder</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>26.00 EUR</g:price>
       <g:condition>new</g:condition>
       <g:brand>L'Atelier d'Isabelle</g:brand>
@@ -657,22 +642,6 @@
       <g:product_type>Décoration faite main &gt; Le bonheur au quotidien</g:product_type>
       <g:google_product_category>696</g:google_product_category>
       <g:material>Papier</g:material>
-      <g:shipping><g:country>FR</g:country><g:service>Livraison à domicile</g:service><g:price>5.90 EUR</g:price></g:shipping>
-    </item>
-    <item>
-      <g:id>a5fb90a2-17ae-4511-a7f1-b4a850db0736</g:id>
-      <g:title>Le jardin de cactus – fait main dans les Vosges</g:title>
-      <g:description>Apportez une touche de nature et d’originalité à votre intérieur avec Le Jardin de Cactus Fleuri, une création entièrement réalisée à la main. Cette composition met en scène plusieurs galets soigneusement peints et décorés à la main pour leur donner l’apparence de petits cactus. Chaque pièce possède ses propres couleurs, motifs et détails, agrémentés de délicates petites fleurs pour une finition pleine de charme. Installés dans un contenant en verre avec un lit de petits graviers, ces cactus forment une composition décorative originale qui apporte une note colorée et chaleureuse sans nécessiter aucun entretien. 🌿 Création artisanale et unique 🎨 Galets peints et décorés à la main 🌸 Petites fleurs décoratives 🏡 Idéal pour décorer une étagère, une table ou un petit coin nature 💚 Une décoration qui apporte de la verdure… sans jamais avoir besoin d’être arrosée !</g:description>
-      <g:link>https://atelier-isabelle.fr/creations/le-jardin-de-cactus</g:link>
-      <g:image_link>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/le-jardin-de-cactus.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>22.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>L'Atelier d'Isabelle</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Décoration faite main &gt; Décorations saisonnières</g:product_type>
-      <g:google_product_category>696</g:google_product_category>
-      <g:material>Galet</g:material>
       <g:shipping><g:country>FR</g:country><g:service>Livraison à domicile</g:service><g:price>5.90 EUR</g:price></g:shipping>
     </item>
     <item>
@@ -1007,7 +976,7 @@
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Décoration faite main &gt; Maison et douceur</g:product_type>
       <g:google_product_category>696</g:google_product_category>
-      <g:material>Galet</g:material>
+      <g:material>Galet/Bois</g:material>
       <g:shipping><g:country>FR</g:country><g:service>Livraison à domicile</g:service><g:price>5.90 EUR</g:price></g:shipping>
     </item>
   </channel>
