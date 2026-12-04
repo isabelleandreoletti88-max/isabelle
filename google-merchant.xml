@@ -37,6 +37,22 @@
       <g:shipping><g:country>FR</g:country><g:service>Livraison à domicile</g:service><g:price>5.90 EUR</g:price></g:shipping>
     </item>
     <item>
+      <g:id>879ddec8-0771-416b-8075-28c2d8399259</g:id>
+      <g:title>Amis sans modération – Tableau déco en galets et bouchons – fait main dans les Vosges</g:title>
+      <g:description>Parce que les bons amis sont à consommer sans modération ! Voici un tableau plein de charme et de bonne humeur qui met à l'honneur l'amitié et les moments de partage. Deux petits personnages, réalisés avec de véritables galets et des bouchons de liège, lèvent leurs coupes pour trinquer à l'amitié. Le tout accompagné d'un joli message : « Amis sans modération… ». Une création originale qui associe matériaux naturels, imagination et une pointe d'humour. Présenté dans un cadre en bois foncé, ce tableau apportera une touche chaleureuse et amusante à votre décoration. C'est une idée cadeau parfaite pour un ami, une amie, un anniversaire, une crémaillère ou simplement pour faire sourire quelqu'un qui compte pour vous. Une création artisanale unique, imaginée et réalisée avec passion dans mon atelier dans les Vosges.</g:description>
+      <g:link>https://atelier-isabelle.fr/creations/amis-sans-moderation-tableau-deco-en-galets-et-bouchons</g:link>
+      <g:image_link>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/amis-sans-moderation-tableau-deco-en-galets-et-bouchons-a4b3158b.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>16.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>L'Atelier d'Isabelle</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Décoration faite main &gt; Amitié</g:product_type>
+      <g:google_product_category>696</g:google_product_category>
+      <g:material>Galet</g:material>
+      <g:shipping><g:country>FR</g:country><g:service>Livraison à domicile</g:service><g:price>5.90 EUR</g:price></g:shipping>
+    </item>
+    <item>
       <g:id>92b124a6-c14c-4844-940d-9bce6262f2a6</g:id>
       <g:title>Arrose tes rêves – fait main dans les Vosges</g:title>
       <g:description>Arrose tes rêves… et laisse ton cœur fleurir » 🌸 Cette création artisanale célèbre les rêves, l’espoir et ces petits bonheurs qui font grandir la vie. Une délicate silhouette habillée d’un joli papier fleuri aux teintes douces et printanières, tient quelques fleurs comme une invitation à prendre soin de ses rêves. Les détails sont réalisés à la main avec patience et minutie, dans l’esprit de L’atelier d’Isabelle : une décoration unique, pleine de douceur et de poésie. Son message positif apporte une jolie touche chaleureuse à une chambre, un bureau ou un petit coin créatif. Une création idéale pour offrir ou simplement se faire plaisir, avec un joli rappel au quotidien : les rêves aussi ont besoin d’être arrosés pour fleurir.</g:description>
@@ -130,6 +146,22 @@
       <g:product_type>Décoration faite main &gt; Belles pensées</g:product_type>
       <g:google_product_category>696</g:google_product_category>
       <g:material>Papier</g:material>
+      <g:shipping><g:country>FR</g:country><g:service>Livraison à domicile</g:service><g:price>5.90 EUR</g:price></g:shipping>
+    </item>
+    <item>
+      <g:id>f03ce59d-56fb-42e5-bfc7-3cf36ecdc761</g:id>
+      <g:title>Complices pour la vie – Tableau décoratif en galets – fait main dans les Vosges</g:title>
+      <g:description>Les plus beaux moments sont ceux que l'on partage ! Ce joli tableau met en scène deux petits personnages réalisés avec de véritables galets, les bras levés pour trinquer ensemble. Leurs deux coupes qui s'entrechoquent symbolisent les instants de bonheur, les fous rires, les souvenirs et cette complicité qui rend certaines relations si précieuses. Avec son message « Complices pour la vie… », cette création apporte une jolie touche d'humour et de tendresse à votre décoration. Réalisé à la main avec des galets et quelques traits dessinés, ce tableau est présenté dans un élégant cadre en bois foncé. C'est une belle idée cadeau pour un couple, des amis inséparables, un anniversaire de mariage, une crémaillère ou simplement pour célébrer une belle complicité. Une création artisanale unique, imaginée et réalisée avec passion dans mon atelier dans les Vosges.</g:description>
+      <g:link>https://atelier-isabelle.fr/creations/complices-pour-la-vie-tableau-decoratif-en-galets</g:link>
+      <g:image_link>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/complices-pour-la-vie-tableau-decoratif-en-galets-5c37aded.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>16.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>L'Atelier d'Isabelle</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Décoration faite main &gt; Amitié</g:product_type>
+      <g:google_product_category>696</g:google_product_category>
+      <g:material>Galet</g:material>
       <g:shipping><g:country>FR</g:country><g:service>Livraison à domicile</g:service><g:price>5.90 EUR</g:price></g:shipping>
     </item>
     <item>
@@ -581,12 +613,28 @@
       <g:shipping><g:country>FR</g:country><g:service>Livraison à domicile</g:service><g:price>5.90 EUR</g:price></g:shipping>
     </item>
     <item>
-      <g:id>2c19d30c-d3d7-4a41-8cd9-fa61a55d8174</g:id>
-      <g:title>Le bonheur se crée – fait main dans les Vosges</g:title>
-      <g:description>Le bonheur, on ne le trouve pas, on le fait… 💕 Cette création artisanale célèbre avec délicatesse les petits bonheurs que l’on choisit de créer au quotidien. La silhouette féminine est façonnée avec soin, tandis que sa jolie robe en papier aux motifs roses apporte une touche tendre et colorée. Dans sa main, un petit cœur vient compléter cette composition pleine de poésie. Le cadre en bois apporte une note chaleureuse et naturelle à l’ensemble, faisant de cette création une décoration originale qui trouvera facilement sa place dans une chambre, un salon ou un petit coin cocooning. 🌿 Une décoration pleine de douceur, à offrir ou à s'offrir, pour garder chaque jour un petit rappel : le bonheur, ça se crée !</g:description>
-      <g:link>https://atelier-isabelle.fr/creations/le-bonheur-se-cree</g:link>
-      <g:image_link>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/le-bonheur-se-cree.webp</g:image_link>
-      <g:availability>backorder</g:availability>
+      <g:id>8ec42178-94f6-4018-a88d-14c1c2a5662c</g:id>
+      <g:title>Le bonheur est ici ! – Tableau décoratif en galets – fait main dans les Vosges</g:title>
+      <g:description>Et si le bonheur se trouvait tout simplement dans les petites choses de la vie ? Avec son message « Le Bonheur est ici ! », ce joli tableau nous invite à profiter de chaque instant et à apprécier les petits plaisirs du quotidien. Au centre, un petit personnage réalisé avec de véritables galets lève les bras vers deux jolis cœurs roses. Les petits nœuds dessinés sur les fils apportent une touche de délicatesse et de fantaisie à cette création. Réalisé à la main avec des matériaux naturels, ce tableau associe simplicité, originalité et poésie. Son cadre en bois noir lui donne du caractère et lui permet de trouver facilement sa place dans votre intérieur. C'est une jolie idée cadeau pour transmettre un message positif, souhaiter du bonheur à un proche, célébrer une nouvelle étape de vie ou simplement faire plaisir. Une création artisanale unique, imaginée et réalisée avec passion dans mon atelier dans les Vosges.</g:description>
+      <g:link>https://atelier-isabelle.fr/creations/le-bonheur-est-ici-tableau-decoratif-en-galets</g:link>
+      <g:image_link>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/le-bonheur-est-ici-tableau-decoratif-en-galets-8e325f38.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>16.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>L'Atelier d'Isabelle</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Décoration faite main &gt; Le bonheur au quotidien</g:product_type>
+      <g:google_product_category>696</g:google_product_category>
+      <g:material>Galet</g:material>
+      <g:shipping><g:country>FR</g:country><g:service>Livraison à domicile</g:service><g:price>5.90 EUR</g:price></g:shipping>
+    </item>
+    <item>
+      <g:id>773fa63c-b182-4e02-bb3d-b24382864f0a</g:id>
+      <g:title>Le bonheur on le fait... – fait main dans les Vosges</g:title>
+      <g:description>Le bonheur ne se cherche pas toujours… parfois, il se crée ! Cette jolie création met en scène une silhouette féminine vêtue d'une élégante robe aux motifs fleuris bleus. Un petit cœur suspendu accompagne délicatement le personnage et apporte une touche de tendresse à cette composition. Au-dessus, un joli message nous rappelle l'essentiel : « Le bonheur, on ne le trouve pas, on le fait ». Une création pleine de poésie et de douceur, qui nous invite à profiter de la vie, à suivre nos envies et à construire notre propre bonheur. Avec ses couleurs bleues lumineuses, ses détails délicats et son cadre en bois clair, ce tableau apportera une touche originale et chaleureuse à votre intérieur. C'est une jolie idée cadeau pour une personne qui aime les messages positifs, pour un anniversaire, une nouvelle étape de vie ou simplement pour faire plaisir. Une création artisanale unique, imaginée et réalisée avec passion dans mon atelier dans les Vosges.</g:description>
+      <g:link>https://atelier-isabelle.fr/creations/le-bonheur-on-le-fait</g:link>
+      <g:image_link>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/le-bonheur-on-le-fait-b242ab66.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
       <g:price>19.90 EUR</g:price>
       <g:condition>new</g:condition>
       <g:brand>L'Atelier d'Isabelle</g:brand>
@@ -602,6 +650,22 @@
       <g:description>« Le bonheur, on ne le trouve pas… on le fait » : une jolie phrase mise en scène avec beaucoup de poésie dans cette décoration entièrement réalisée à la main. La silhouette d’une petite fille en fil de papier, vêtue d’une jolie robe fleurie aux motifs de fraises, tient délicatement un fil qui mène jusqu’à un cœur rose. L’ensemble est présenté sur un fond noir pailleté, dans un cadre noir qui apporte une touche moderne et élégante. Chaque élément est soigneusement assemblé à la main, faisant de cette pièce une décoration unique et originale. Elle trouvera facilement sa place dans une chambre, un salon, un bureau ou un espace créatif, et peut également être une jolie idée de cadeau pour transmettre un message positif et plein de tendresse.</g:description>
       <g:link>https://atelier-isabelle.fr/creations/le-bonheur-se-cree-2</g:link>
       <g:image_link>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/le-bonheur-se-cree-2.webp</g:image_link>
+      <g:availability>backorder</g:availability>
+      <g:price>19.90 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>L'Atelier d'Isabelle</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Décoration faite main &gt; Le bonheur au quotidien</g:product_type>
+      <g:google_product_category>696</g:google_product_category>
+      <g:material>Papier</g:material>
+      <g:shipping><g:country>FR</g:country><g:service>Livraison à domicile</g:service><g:price>5.90 EUR</g:price></g:shipping>
+    </item>
+    <item>
+      <g:id>2c19d30c-d3d7-4a41-8cd9-fa61a55d8174</g:id>
+      <g:title>Le bonheur se crée – fait main dans les Vosges</g:title>
+      <g:description>Le bonheur, on ne le trouve pas, on le fait… 💕 Cette création artisanale célèbre avec délicatesse les petits bonheurs que l’on choisit de créer au quotidien. La silhouette féminine est façonnée avec soin, tandis que sa jolie robe en papier aux motifs roses apporte une touche tendre et colorée. Dans sa main, un petit cœur vient compléter cette composition pleine de poésie. Le cadre en bois apporte une note chaleureuse et naturelle à l’ensemble, faisant de cette création une décoration originale qui trouvera facilement sa place dans une chambre, un salon ou un petit coin cocooning. 🌿 Une décoration pleine de douceur, à offrir ou à s'offrir, pour garder chaque jour un petit rappel : le bonheur, ça se crée !</g:description>
+      <g:link>https://atelier-isabelle.fr/creations/le-bonheur-se-cree</g:link>
+      <g:image_link>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/le-bonheur-se-cree.webp</g:image_link>
       <g:availability>backorder</g:availability>
       <g:price>19.90 EUR</g:price>
       <g:condition>new</g:condition>
@@ -852,6 +916,22 @@
       <g:shipping><g:country>FR</g:country><g:service>Livraison à domicile</g:service><g:price>5.90 EUR</g:price></g:shipping>
     </item>
     <item>
+      <g:id>1b07f5af-28fa-401c-bfef-b4c3eae0a371</g:id>
+      <g:title>Toi &amp; Moi – Une jolie histoire d'amour en galets – fait main dans les Vosges</g:title>
+      <g:description>Parce que les plus belles histoires s'écrivent à deux… Ce joli tableau met en scène deux petits oiseaux réalisés avec de véritables galets, posés tendrement sur une branche. Au-dessus d'eux, un petit cœur portant le mot « Love » et quelques notes de musique apportent une touche de poésie à cette scène pleine de charme. Avec son message « Toi &amp; Moi », cette création symbolise l'amour, la tendresse et la complicité qui unissent deux personnes. Réalisé à la main avec des matériaux naturels et présenté dans un joli cadre en bois foncé, ce tableau trouvera facilement sa place dans un intérieur chaleureux. C'est une jolie idée cadeau pour un couple, la Saint-Valentin, un anniversaire de rencontre, un mariage ou tout simplement pour faire plaisir à la personne que l'on aime. Une création artisanale unique, imaginée et réalisée avec passion dans mon atelier dans les Vosges.</g:description>
+      <g:link>https://atelier-isabelle.fr/creations/toi-moi-une-jolie-histoire-d-amour-en-galets</g:link>
+      <g:image_link>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/toi-moi-une-jolie-histoire-d-amour-en-galets-2b058032.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>16.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>L'Atelier d'Isabelle</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Décoration faite main &gt; Amour</g:product_type>
+      <g:google_product_category>696</g:google_product_category>
+      <g:material>Galet</g:material>
+      <g:shipping><g:country>FR</g:country><g:service>Livraison à domicile</g:service><g:price>5.90 EUR</g:price></g:shipping>
+    </item>
+    <item>
       <g:id>75f2c364-568e-46e8-ac65-3faca59c1562</g:id>
       <g:title>Toi et moi – fait main dans les Vosges</g:title>
       <g:description>Toi &amp; Moi – Une histoire à deux est une création artisanale pleine de douceur, imaginée pour célébrer la complicité et les liens qui nous unissent. Dans ce cadre en bois, deux personnages prennent vie grâce à un délicat travail de fil et de papier. Leurs vêtements aux motifs colorés et complémentaires apportent une touche joyeuse et originale à l’ensemble, tandis que leurs mains reliées symbolisent tout simplement le lien, la tendresse et la complicité. La création est accompagnée de cette jolie phrase manuscrite : « Il n’y a que Toi qui rime avec Moi », une petite déclaration pleine de poésie qui donne tout son charme à cette pièce. 💕 Une création idéale pour offrir à deux, célébrer un couple ou simplement apporter une petite touche d’amour et de poésie dans son intérieur.</g:description>
@@ -961,6 +1041,38 @@
       <g:product_type>Décoration faite main &gt; Famille</g:product_type>
       <g:google_product_category>696</g:google_product_category>
       <g:material>Papier</g:material>
+      <g:shipping><g:country>FR</g:country><g:service>Livraison à domicile</g:service><g:price>5.90 EUR</g:price></g:shipping>
+    </item>
+    <item>
+      <g:id>93963633-6259-4e04-8524-6d1675202b90</g:id>
+      <g:title>Vis tes rêves – fait main dans les Vosges</g:title>
+      <g:description>Parce que les rêves sont faits pour être vécus ! Ce joli tableau en galets met en scène un petit personnage qui s'élance vers une étoile, avec un message plein d'optimisme : « Vis tes rêves ». Réalisée à la main avec de véritables galets, cette création associe simplicité, naturel et poésie. Chaque élément trouve sa place pour donner vie à une petite scène pleine de tendresse. Présenté dans un cadre en bois clair, ce tableau apportera une touche originale et chaleureuse à votre intérieur. Une jolie idée cadeau pour transmettre un message positif à une personne qui vous est chère… ou simplement pour se rappeler chaque jour qu'il faut croire en ses rêves ! Une création artisanale unique, imaginée et réalisée avec passion dans mon atelier dans les Vosges.</g:description>
+      <g:link>https://atelier-isabelle.fr/creations/vis-tes-reves</g:link>
+      <g:image_link>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/vis-tes-reves-60e81fdf.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>16.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>L'Atelier d'Isabelle</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Décoration faite main &gt; Belles pensées</g:product_type>
+      <g:google_product_category>696</g:google_product_category>
+      <g:material>Galet</g:material>
+      <g:shipping><g:country>FR</g:country><g:service>Livraison à domicile</g:service><g:price>5.90 EUR</g:price></g:shipping>
+    </item>
+    <item>
+      <g:id>03f1eb56-bff1-48b3-a554-e41c52325c51</g:id>
+      <g:title>Vise les étoiles – Tableau décoratif en galets – fait main dans les Vosges</g:title>
+      <g:description>N'oublie jamais de croire en tes rêves et de viser les étoiles ! Ce joli tableau met en scène un petit personnage réalisé avec deux véritables galets, les bras levés vers deux belles étoiles dorées. Avec son message « Vise les étoiles… », cette création symbolise l'espoir, les rêves, les projets et l'envie d'aller toujours plus loin. Les galets naturels apportent une touche authentique à cette composition épurée, tandis que les étoiles dorées illuminent l'ensemble. Présenté dans un élégant cadre en bois noir, ce tableau trouvera facilement sa place dans une chambre, un bureau ou un intérieur chaleureux. C'est une jolie idée cadeau pour encourager un proche, féliciter quelqu'un pour un nouveau départ, accompagner un projet ou simplement transmettre un message positif. Une création artisanale unique, imaginée et réalisée avec passion dans mon atelier dans les Vosges.</g:description>
+      <g:link>https://atelier-isabelle.fr/creations/vise-les-etoiles-tableau-decoratif-en-galets</g:link>
+      <g:image_link>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/vise-les-etoiles-tableau-decoratif-en-galets-b1bcc169.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>16.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>L'Atelier d'Isabelle</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Décoration faite main &gt; Belles pensées</g:product_type>
+      <g:google_product_category>696</g:google_product_category>
+      <g:material>Galet</g:material>
       <g:shipping><g:country>FR</g:country><g:service>Livraison à domicile</g:service><g:price>5.90 EUR</g:price></g:shipping>
     </item>
     <item>

@@ -2,97 +2,97 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://atelier-isabelle.fr/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://atelier-isabelle.fr/boutique</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://atelier-isabelle.fr/personnalisation</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://atelier-isabelle.fr/a-propos</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://atelier-isabelle.fr/evenements</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://atelier-isabelle.fr/contact</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://atelier-isabelle.fr/informations-legales</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://atelier-isabelle.fr/mentions-legales</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://atelier-isabelle.fr/politique-confidentialite</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://atelier-isabelle.fr/cookies</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.1</priority>
   </url>
   <url>
     <loc>https://atelier-isabelle.fr/gestion-des-cookies</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.1</priority>
   </url>
   <url>
     <loc>https://atelier-isabelle.fr/conditions-utilisation</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.1</priority>
   </url>
   <url>
     <loc>https://atelier-isabelle.fr/mediation-consommation</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.1</priority>
   </url>
   <url>
     <loc>https://atelier-isabelle.fr/informations-commerciales</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.1</priority>
   </url>
   <url>
     <loc>https://atelier-isabelle.fr/conditions-generales-de-vente</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://atelier-isabelle.fr/livraison</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://atelier-isabelle.fr/retours-remboursements</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://atelier-isabelle.fr/droit-de-retractation</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://atelier-isabelle.fr/formulaire-retractation</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.1</priority>
   </url>
   <url>
@@ -163,6 +163,12 @@
     <image:image><image:loc>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/aime-la-vie.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://atelier-isabelle.fr/creations/amis-sans-moderation-tableau-deco-en-galets-et-bouchons</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/amis-sans-moderation-tableau-deco-en-galets-et-bouchons-a4b3158b.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://atelier-isabelle.fr/creations/arrose-tes-reves</loc>
     <lastmod>2026-11-17</lastmod>
     <priority>0.7</priority>
@@ -197,6 +203,12 @@
     <lastmod>2026-11-17</lastmod>
     <priority>0.7</priority>
     <image:image><image:loc>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/chaque-jour-est-un-cadeau.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://atelier-isabelle.fr/creations/complices-pour-la-vie-tableau-decoratif-en-galets</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/complices-pour-la-vie-tableau-decoratif-en-galets-5c37aded.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://atelier-isabelle.fr/creations/croire-en-soi</loc>
@@ -391,16 +403,28 @@
     <image:image><image:loc>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/le-bonheur-est-dans-les-petites-choses.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://atelier-isabelle.fr/creations/le-bonheur-se-cree</loc>
-    <lastmod>2026-11-17</lastmod>
+    <loc>https://atelier-isabelle.fr/creations/le-bonheur-est-ici-tableau-decoratif-en-galets</loc>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
-    <image:image><image:loc>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/le-bonheur-se-cree.webp</image:loc></image:image>
+    <image:image><image:loc>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/le-bonheur-est-ici-tableau-decoratif-en-galets-8e325f38.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://atelier-isabelle.fr/creations/le-bonheur-on-le-fait</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/le-bonheur-on-le-fait-b242ab66.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://atelier-isabelle.fr/creations/le-bonheur-se-cree-2</loc>
     <lastmod>2026-11-17</lastmod>
     <priority>0.7</priority>
     <image:image><image:loc>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/le-bonheur-se-cree-2.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://atelier-isabelle.fr/creations/le-bonheur-se-cree</loc>
+    <lastmod>2026-11-17</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/le-bonheur-se-cree.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://atelier-isabelle.fr/creations/le-bonheur-se-cultive</loc>
@@ -511,6 +535,12 @@
     <image:image><image:loc>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/soeurs-de-coeur.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://atelier-isabelle.fr/creations/toi-moi-une-jolie-histoire-d-amour-en-galets</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/toi-moi-une-jolie-histoire-d-amour-en-galets-2b058032.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://atelier-isabelle.fr/creations/toi-et-moi</loc>
     <lastmod>2026-11-17</lastmod>
     <priority>0.7</priority>
@@ -569,6 +599,18 @@
     <lastmod>2026-11-17</lastmod>
     <priority>0.7</priority>
     <image:image><image:loc>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/une-soeur-une-amie-pour-la-vie.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://atelier-isabelle.fr/creations/vis-tes-reves</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/vis-tes-reves-60e81fdf.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://atelier-isabelle.fr/creations/vise-les-etoiles-tableau-decoratif-en-galets</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/vise-les-etoiles-tableau-decoratif-en-galets-b1bcc169.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://atelier-isabelle.fr/creations/welcome-en-bois-et-galets-2</loc>
