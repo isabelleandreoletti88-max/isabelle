@@ -26,7 +26,7 @@
       <g:description>Apportez une touche de douceur et de positivité à votre intérieur avec ce cadre décoratif entièrement réalisé à la main. Au centre, un personnage délicatement façonné en matière naturelle prend vie dans une jolie robe fleurie, tenant précieusement un cœur portant le mot « Love ». Au-dessus, une phrase inspirante vient compléter cette création : « Aime la vie que tu vis Vis la vie que tu aimes » Les matières naturelles, les tons doux et le cadre en bois créent un ensemble chaleureux et authentique, parfait pour une décoration pleine de charme. Une décoration originale et pleine de sens, à offrir ou à s’offrir pour garder chaque jour un petit rappel de profiter de la vie et de l’aimer pleinement.</g:description>
       <g:link>https://atelier-isabelle.fr/creations/aime-la-vie</g:link>
       <g:image_link>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/aime-la-vie.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>backorder</g:availability>
       <g:price>19.90 EUR</g:price>
       <g:condition>new</g:condition>
       <g:brand>L'Atelier d'Isabelle</g:brand>
@@ -146,22 +146,6 @@
       <g:product_type>Décoration faite main &gt; Belles pensées</g:product_type>
       <g:google_product_category>696</g:google_product_category>
       <g:material>Papier</g:material>
-      <g:shipping><g:country>FR</g:country><g:service>Livraison à domicile</g:service><g:price>5.90 EUR</g:price></g:shipping>
-    </item>
-    <item>
-      <g:id>f03ce59d-56fb-42e5-bfc7-3cf36ecdc761</g:id>
-      <g:title>Complices pour la vie – Tableau décoratif en galets – fait main dans les Vosges</g:title>
-      <g:description>Les plus beaux moments sont ceux que l'on partage ! Ce joli tableau met en scène deux petits personnages réalisés avec de véritables galets, les bras levés pour trinquer ensemble. Leurs deux coupes qui s'entrechoquent symbolisent les instants de bonheur, les fous rires, les souvenirs et cette complicité qui rend certaines relations si précieuses. Avec son message « Complices pour la vie… », cette création apporte une jolie touche d'humour et de tendresse à votre décoration. Réalisé à la main avec des galets et quelques traits dessinés, ce tableau est présenté dans un élégant cadre en bois foncé. C'est une belle idée cadeau pour un couple, des amis inséparables, un anniversaire de mariage, une crémaillère ou simplement pour célébrer une belle complicité. Une création artisanale unique, imaginée et réalisée avec passion dans mon atelier dans les Vosges.</g:description>
-      <g:link>https://atelier-isabelle.fr/creations/complices-pour-la-vie-tableau-decoratif-en-galets</g:link>
-      <g:image_link>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/complices-pour-la-vie-tableau-decoratif-en-galets-5c37aded.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>16.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>L'Atelier d'Isabelle</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Décoration faite main &gt; Amitié</g:product_type>
-      <g:google_product_category>696</g:google_product_category>
-      <g:material>Galet</g:material>
       <g:shipping><g:country>FR</g:country><g:service>Livraison à domicile</g:service><g:price>5.90 EUR</g:price></g:shipping>
     </item>
     <item>
@@ -538,7 +522,7 @@
       <g:description>« Le plus doux bonheur est celui qu’on partage » : une jolie création pleine de poésie et de douceur, réalisée entièrement à la main. Deux personnages délicatement façonnés en papier se rapprochent dans une scène tendre et complice. Leurs vêtements aux motifs différents, les petits détails réalisés à la main et le délicat bouquet de fleurs apportent à l’ensemble beaucoup de charme et de personnalité. Présentée dans un cadre blanc, cette décoration trouvera facilement sa place dans une maison, sur un meuble ou accrochée au mur. Une création originale qui peut également être une belle idée de cadeau pour célébrer un couple, une rencontre, un anniversaire de mariage ou simplement l’amour et la complicité.</g:description>
       <g:link>https://atelier-isabelle.fr/creations/le-bonheur-a-deux</g:link>
       <g:image_link>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/le-bonheur-a-deux.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>backorder</g:availability>
       <g:price>26.00 EUR</g:price>
       <g:condition>new</g:condition>
       <g:brand>L'Atelier d'Isabelle</g:brand>
