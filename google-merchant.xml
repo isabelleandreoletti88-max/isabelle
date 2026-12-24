@@ -21,6 +21,22 @@
       <g:shipping><g:country>FR</g:country><g:service>Livraison à domicile</g:service><g:price>5.90 EUR</g:price></g:shipping>
     </item>
     <item>
+      <g:id>4b40ab2d-7ddc-4c09-b596-829e2a848365</g:id>
+      <g:title>Adoptez la zen attitude – fait main dans les Vosges</g:title>
+      <g:description>Envie d'une petite touche de douceur et de bonne humeur dans votre décoration ? Avec son message plein de positivité « Adoptez la zen attitude », ce cadre original invite à prendre la vie du bon côté et à savourer les petits plaisirs du quotidien. Son allure joyeuse et son style délicat en font une décoration pleine de charme, idéale pour apporter une note chaleureuse et originale à votre maison. Chaque détail est réalisé avec soin, dans l'esprit des créations artisanales de L'atelier d'Isabelle. Une jolie idée cadeau pour faire sourire un proche, encourager une personne chère ou simplement se faire plaisir !</g:description>
+      <g:link>https://atelier-isabelle.fr/creations/adoptez-la-zen-attitude</g:link>
+      <g:image_link>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/adoptez-la-zen-attitude-8ba11a4b.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>19.90 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>L'Atelier d'Isabelle</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Décoration faite main &gt; Belles pensées</g:product_type>
+      <g:google_product_category>696</g:google_product_category>
+      <g:material>Papier</g:material>
+      <g:shipping><g:country>FR</g:country><g:service>Livraison à domicile</g:service><g:price>5.90 EUR</g:price></g:shipping>
+    </item>
+    <item>
       <g:id>c4be342d-d6d1-43b1-ba7d-55f120f481b1</g:id>
       <g:title>Aime la vie – fait main dans les Vosges</g:title>
       <g:description>Apportez une touche de douceur et de positivité à votre intérieur avec ce cadre décoratif entièrement réalisé à la main. Au centre, un personnage délicatement façonné en matière naturelle prend vie dans une jolie robe fleurie, tenant précieusement un cœur portant le mot « Love ». Au-dessus, une phrase inspirante vient compléter cette création : « Aime la vie que tu vis Vis la vie que tu aimes » Les matières naturelles, les tons doux et le cadre en bois créent un ensemble chaleureux et authentique, parfait pour une décoration pleine de charme. Une décoration originale et pleine de sens, à offrir ou à s’offrir pour garder chaque jour un petit rappel de profiter de la vie et de l’aimer pleinement.</g:description>
@@ -122,7 +138,7 @@
       <g:description>Croire en soi, c’est une décoration originale et positive, entièrement réalisée à la main. Cette jolie silhouette féminine habillée d’un papier aux rayures colorées, apporte une touche à la fois poétique, chaleureuse et inspirante à votre intérieur. La création est accompagnée de la phrase : « La confiance en soi est le premier secret du succès. » Une petite attention pleine de sens, idéale pour apporter une dose de confiance, de motivation et de bonne humeur au quotidien. À offrir ou à s’offrir, pour décorer un intérieur avec une jolie pensée positive et rappeler chaque jour que la confiance en soi peut être le début de belles réussites</g:description>
       <g:link>https://atelier-isabelle.fr/creations/croire-en-soi</g:link>
       <g:image_link>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/croire-en-soi.webp</g:image_link>
-      <g:availability>backorder</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>19.90 EUR</g:price>
       <g:condition>new</g:condition>
       <g:brand>L'Atelier d'Isabelle</g:brand>
@@ -242,6 +258,21 @@
       <g:product_type>Décoration faite main &gt; Amitié</g:product_type>
       <g:google_product_category>696</g:google_product_category>
       <g:material>Papier</g:material>
+      <g:shipping><g:country>FR</g:country><g:service>Livraison à domicile</g:service><g:price>5.90 EUR</g:price></g:shipping>
+    </item>
+    <item>
+      <g:id>5ebb89e3-4c57-4fa8-8a63-0d2dbb9a8a3c</g:id>
+      <g:title>L'amour est le soleil... – fait main dans les Vosges</g:title>
+      <g:description>Laissez entrer un peu de poésie et de douceur dans votre intérieur avec cette création artisanale pleine de charme. Dans un élégant cadre noir, une silhouette féminine prend vie grâce à de délicats fils de matière naturelle. Sa jolie robe rose ornée de petits motifs « LOVE » et son bouquet de fleurs apportent une touche de fraîcheur et de gaieté à cette composition. Deux phrases viennent compléter cette création : « L'amour est le soleil… » « …qui fait éclore les fleurs de l'âme. » Un joli message qui célèbre l'amour sous toutes ses formes et nous rappelle combien les petites attentions et les sentiments font fleurir nos vies. À offrir à une personne chère à votre cœur ou à s'offrir pour décorer son intérieur avec une touche de poésie.</g:description>
+      <g:link>https://atelier-isabelle.fr/creations/l-amour-est-le-soleil</g:link>
+      <g:image_link>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/l-amour-est-le-soleil-d6f2eda8.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>19.90 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>L'Atelier d'Isabelle</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Décoration faite main &gt; Belles pensées</g:product_type>
+      <g:google_product_category>696</g:google_product_category>
       <g:shipping><g:country>FR</g:country><g:service>Livraison à domicile</g:service><g:price>5.90 EUR</g:price></g:shipping>
     </item>
     <item>
@@ -380,6 +411,22 @@
       <g:image_link>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/la-vie-est-belle.webp</g:image_link>
       <g:availability>backorder</g:availability>
       <g:price>18.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>L'Atelier d'Isabelle</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Décoration faite main &gt; Belles pensées</g:product_type>
+      <g:google_product_category>696</g:google_product_category>
+      <g:material>Papier</g:material>
+      <g:shipping><g:country>FR</g:country><g:service>Livraison à domicile</g:service><g:price>5.90 EUR</g:price></g:shipping>
+    </item>
+    <item>
+      <g:id>3dbccfb1-8f4c-42a7-be59-fd5b0ad63959</g:id>
+      <g:title>La vie est chouette – fait main dans les Vosges</g:title>
+      <g:description>Apportez une petite touche de douceur et d'originalité à votre intérieur avec cette adorable chouette décorative. Réalisée entièrement à la main, elle associe de jolies nuances de brun, de beige et de doré. Ses ailes aux motifs délicats, ses grands yeux malicieux et ses petites pattes lui donnent un charme tout particulier. Présentée dans un cadre en bois foncé sur un fond naturel, elle est accompagnée de son joli message «La vie est chouette». Cette création artisanale fera un cadeau plein de tendresse et de bonne humeur pour toutes les occasions</g:description>
+      <g:link>https://atelier-isabelle.fr/creations/la-vie-est-chouette</g:link>
+      <g:image_link>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/la-vie-est-chouette-0845bf8e.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>19.90 EUR</g:price>
       <g:condition>new</g:condition>
       <g:brand>L'Atelier d'Isabelle</g:brand>
       <g:identifier_exists>no</g:identifier_exists>
@@ -533,11 +580,11 @@
       <g:shipping><g:country>FR</g:country><g:service>Livraison à domicile</g:service><g:price>5.90 EUR</g:price></g:shipping>
     </item>
     <item>
-      <g:id>2c19d30c-d3d7-4a41-8cd9-fa61a55d8174</g:id>
+      <g:id>03efe4fb-e681-4174-a410-e9d07a511793</g:id>
       <g:title>Le bonheur se crée – fait main dans les Vosges</g:title>
-      <g:description>Le bonheur, on ne le trouve pas, on le fait… 💕 Cette création artisanale célèbre avec délicatesse les petits bonheurs que l’on choisit de créer au quotidien. La silhouette féminine est façonnée avec soin, tandis que sa jolie robe en papier aux motifs roses apporte une touche tendre et colorée. Dans sa main, un petit cœur vient compléter cette composition pleine de poésie. Le cadre en bois apporte une note chaleureuse et naturelle à l’ensemble, faisant de cette création une décoration originale qui trouvera facilement sa place dans une chambre, un salon ou un petit coin cocooning. 🌿 Une décoration pleine de douceur, à offrir ou à s'offrir, pour garder chaque jour un petit rappel : le bonheur, ça se crée !</g:description>
-      <g:link>https://atelier-isabelle.fr/creations/le-bonheur-se-cree</g:link>
-      <g:image_link>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/le-bonheur-se-cree.webp</g:image_link>
+      <g:description>« Le bonheur, on ne le trouve pas… on le fait » : une jolie phrase mise en scène avec beaucoup de poésie dans cette décoration entièrement réalisée à la main. La silhouette d’une petite fille en fil de papier, vêtue d’une jolie robe fleurie aux motifs de fraises, tient délicatement un fil qui mène jusqu’à un cœur rose. L’ensemble est présenté sur un fond noir pailleté, dans un cadre noir qui apporte une touche moderne et élégante. Chaque élément est soigneusement assemblé à la main, faisant de cette pièce une décoration unique et originale. Elle trouvera facilement sa place dans une chambre, un salon, un bureau ou un espace créatif, et peut également être une jolie idée de cadeau pour transmettre un message positif et plein de tendresse.</g:description>
+      <g:link>https://atelier-isabelle.fr/creations/le-bonheur-se-cree-2</g:link>
+      <g:image_link>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/le-bonheur-se-cree-2.webp</g:image_link>
       <g:availability>backorder</g:availability>
       <g:price>19.90 EUR</g:price>
       <g:condition>new</g:condition>
@@ -549,11 +596,11 @@
       <g:shipping><g:country>FR</g:country><g:service>Livraison à domicile</g:service><g:price>5.90 EUR</g:price></g:shipping>
     </item>
     <item>
-      <g:id>03efe4fb-e681-4174-a410-e9d07a511793</g:id>
+      <g:id>2c19d30c-d3d7-4a41-8cd9-fa61a55d8174</g:id>
       <g:title>Le bonheur se crée – fait main dans les Vosges</g:title>
-      <g:description>« Le bonheur, on ne le trouve pas… on le fait » : une jolie phrase mise en scène avec beaucoup de poésie dans cette décoration entièrement réalisée à la main. La silhouette d’une petite fille en fil de papier, vêtue d’une jolie robe fleurie aux motifs de fraises, tient délicatement un fil qui mène jusqu’à un cœur rose. L’ensemble est présenté sur un fond noir pailleté, dans un cadre noir qui apporte une touche moderne et élégante. Chaque élément est soigneusement assemblé à la main, faisant de cette pièce une décoration unique et originale. Elle trouvera facilement sa place dans une chambre, un salon, un bureau ou un espace créatif, et peut également être une jolie idée de cadeau pour transmettre un message positif et plein de tendresse.</g:description>
-      <g:link>https://atelier-isabelle.fr/creations/le-bonheur-se-cree-2</g:link>
-      <g:image_link>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/le-bonheur-se-cree-2.webp</g:image_link>
+      <g:description>Le bonheur, on ne le trouve pas, on le fait… 💕 Cette création artisanale célèbre avec délicatesse les petits bonheurs que l’on choisit de créer au quotidien. La silhouette féminine est façonnée avec soin, tandis que sa jolie robe en papier aux motifs roses apporte une touche tendre et colorée. Dans sa main, un petit cœur vient compléter cette composition pleine de poésie. Le cadre en bois apporte une note chaleureuse et naturelle à l’ensemble, faisant de cette création une décoration originale qui trouvera facilement sa place dans une chambre, un salon ou un petit coin cocooning. 🌿 Une décoration pleine de douceur, à offrir ou à s'offrir, pour garder chaque jour un petit rappel : le bonheur, ça se crée !</g:description>
+      <g:link>https://atelier-isabelle.fr/creations/le-bonheur-se-cree</g:link>
+      <g:image_link>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/le-bonheur-se-cree.webp</g:image_link>
       <g:availability>backorder</g:availability>
       <g:price>19.90 EUR</g:price>
       <g:condition>new</g:condition>
@@ -677,6 +724,22 @@
       <g:shipping><g:country>FR</g:country><g:service>Livraison à domicile</g:service><g:price>5.90 EUR</g:price></g:shipping>
     </item>
     <item>
+      <g:id>cc4e7770-6bd1-4f76-bacd-7b4cb8de5af6</g:id>
+      <g:title>Ose être toi – fait main dans les Vosges</g:title>
+      <g:description>Parce que chacune est unique, cette création artisanale célèbre la liberté d'être soi-même. Dans son cadre noir élégant, une silhouette féminine prend vie grâce à de délicats fils de matière naturelle et une jolie robe aux motifs végétaux dans des tons doux et apaisants. Ses bras ouverts évoquent la liberté, la joie de vivre et l'envie de profiter pleinement de chaque instant. Son message « Ose être TOI » en fait une décoration pleine de sens, mais aussi une belle idée cadeau pour une personne chère à votre cœur. À offrir ou à s'offrir, pour se rappeler chaque jour qu'il est important de rester soi-même</g:description>
+      <g:link>https://atelier-isabelle.fr/creations/ose-etre-toi</g:link>
+      <g:image_link>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/ose-etre-toi-0c3f3b07.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>19.90 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>L'Atelier d'Isabelle</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Décoration faite main &gt; Belles pensées</g:product_type>
+      <g:google_product_category>696</g:google_product_category>
+      <g:material>Papier</g:material>
+      <g:shipping><g:country>FR</g:country><g:service>Livraison à domicile</g:service><g:price>5.90 EUR</g:price></g:shipping>
+    </item>
+    <item>
       <g:id>32118a6b-890c-4225-ae8a-a0f9538f4f01</g:id>
       <g:title>Pensez moins, vivez plus – fait main dans les Vosges</g:title>
       <g:description>Pensez moins, vivez plus : une jolie petite phrase qui prend vie dans cette création artisanale pleine de légèreté. Réalisée à la main, cette silhouette féminine est habillée d’une délicate robe fleurie aux tons jaunes, blancs et verts. Ses lignes tout en simplicité lui donnent un charme original et poétique, tandis que la phrase qui l’accompagne apporte une petite touche positive au quotidien. Son cadre blanc met délicatement en valeur la création et lui permet de s’intégrer facilement dans différents styles de décoration. Une décoration qui n’est pas seulement jolie : elle nous rappelle aussi de profiter davantage des petits bonheurs de la vie.</g:description>
@@ -715,6 +778,22 @@
       <g:link>https://atelier-isabelle.fr/creations/prends-la-vie-cote-paillettes</g:link>
       <g:image_link>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/prends-la-vie-cote-paillettes.webp</g:image_link>
       <g:availability>backorder</g:availability>
+      <g:price>19.90 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>L'Atelier d'Isabelle</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Décoration faite main &gt; Belles pensées</g:product_type>
+      <g:google_product_category>696</g:google_product_category>
+      <g:material>Papier</g:material>
+      <g:shipping><g:country>FR</g:country><g:service>Livraison à domicile</g:service><g:price>5.90 EUR</g:price></g:shipping>
+    </item>
+    <item>
+      <g:id>66a0bbc2-7f58-416f-b053-562689d4d62c</g:id>
+      <g:title>Prends le temps d'être heureux – fait main dans les Vosges</g:title>
+      <g:description>Avec son joli message « Prends le temps de faire ce qui rend ton âme heureuse », ce cadre décoratif nous rappelle l'importance de profiter des petits bonheurs de la vie et de ne jamais oublier ce qui nous fait sourire. Entièrement réalisé à la main, ce petit personnage prend vie grâce à un délicat assemblage de ficelle et de papier décoratif. Sa jolie robe blanche parsemée de cœurs colorés et ses deux petits ballons apportent une touche de gaieté et de légèreté à l'ensemble. Son fond naturel et son cadre foncé lui donnent un charme authentique et chaleureux. À poser ou à accrocher, cette création trouvera facilement sa place dans votre intérieur. Une belle idée cadeau pour une personne qui compte, pour transmettre un message positif ou tout simplement pour se rappeler chaque jour que le bonheur se cultive au quotidien.</g:description>
+      <g:link>https://atelier-isabelle.fr/creations/prends-le-temps-d-etre-heureux</g:link>
+      <g:image_link>https://clkkasnnbiktrrncabjc.supabase.co/storage/v1/object/public/product-images/catalogue/prends-le-temps-d-etre-heureux-120a3352.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
       <g:price>19.90 EUR</g:price>
       <g:condition>new</g:condition>
       <g:brand>L'Atelier d'Isabelle</g:brand>
